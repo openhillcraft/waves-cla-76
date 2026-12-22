@@ -62,3 +62,4 @@ Set the input gain by ear and match output to bypass before you judge anything. 
 Waves CLA 76 is a trademark of Waves Audio Ltd. This page is an independent write-up and is not affiliated with or endorsed by Waves. Plugin behavior and available controls may differ between versions.
 
 <!-- m:f0c246ed01 -->
+
